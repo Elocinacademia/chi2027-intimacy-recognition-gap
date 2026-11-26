@@ -12,11 +12,6 @@ The materials represent a snapshot of the apps and policies examined between Jun
 - [`Codebook.pdf`](Codebook.pdf) presents the themes, codes, and definitions used in the policy analysis.
 - [`Operational_Criteria.pdf`](Operational_Criteria.pdf) presents the criteria used to trace policy statements to observable user-facing implementation.
 
-## Data organisation
-
-App identifiers (`APP1`–`APP42`) correspond to the identifiers used in the paper. The repository contains 42 Privacy Policies and 41 available Terms of Service documents. Empty metadata fields indicate that the relevant information was not stated, not detected, or not available in the collected materials.
-
-Character counts in `Policy_Metadata.csv` exclude whitespace. Complete dates use the `YYYY-MM-DD` format, while dates reported only by month use `YYYY-MM`.
 
 ## Use and citation
 

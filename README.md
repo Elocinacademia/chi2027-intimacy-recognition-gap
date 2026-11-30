@@ -1,5 +1,12 @@
 # The Intimacy Recognition Gap: Tracing Policy, User Control, and Accountability in Romantic AI Companion Apps
 
+> [!IMPORTANT]
+> Materials currently included in the appendix of the paper will be
+> relocated to this repository to keep the manuscript concise and
+> focused. These supplementary materials will ultimately be archived
+> on Zenodo to ensure long-term accessibility and preservation,
+> in support of open science and research transparency.
+
 This repository contains supplementary materials for our study of data governance, user control, and accountability across 42 romantic AI companion apps. The study combines policy analysis with task-based inspection of user-facing interfaces and system behaviour.
 
 The materials represent a snapshot of the apps and policies examined between June and early August 2026. Policies and app features may have changed since the study period.
